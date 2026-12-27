@@ -126,16 +126,9 @@ In this final scenario, we investigated a simulated attack chain where an employ
 
 > ***Answer: F:** Methodology: Worms are designed to spread. Keeping my filter on **Event ID 11**, I continued tracking the malware’s activity. Look another usb drive connected to pc.*
 >
-> ## Original Source and Attribution
-Original Author: Lanoth_Darshana
 
-# Original Documentation:
-https://medium.com/@lanothdarshana/windows-threat-detection-1-dbe927df4d96
-
-The original documentation belongs to its respective author. Refer to the original publication for its screenshots and walkthrough. Any reused material must comply with the author's applicable licence or permission.
 # Attribution
 A huge credit to Lanoth_Darshana for creating the original documentation featured in this repository!
-
-I have completed this learning path myself and am sharing these materials here as evidence of my course completion and to track my personal learning journey.
-
-Thanks for reading.
+I have completed this learning path myself and am sharing these materials here as evidence
+of my course completion and to track my personal learning journey.
+Thanks for reading 
